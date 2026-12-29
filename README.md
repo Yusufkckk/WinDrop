@@ -89,4 +89,18 @@ Telefondan gönderilen metin ve linkler anında Windows panosuna kopyalanır; PC
 
 ---
 
+<details>
+<summary>⚙️ Teknik Altyapı (Geliştiriciler İçin)</summary>
+
+<br>
+
+- **Masaüstü & Çekirdek:** Python 3.11, `PyWebView` (Edge WebView2), `pystray`, `Pillow`, Win32 `ctypes` (yerel pano, tek örnek Mutex, UAC güvenlik duvarı)
+- **Ağ & Aktarım:** Çok iş parçacıklı `ThreadingHTTPServer`, 2 MB parçalı devam ettirilebilir (resumable) yükleme, akış tabanlı anlık ZIP (`ZIP_STORED`), `Zeroconf` (mDNS) uyku/uyanma & arayüz gözcüsü
+- **Mobil Arayüz:** Sıfır bağımlılıklı HTML/CSS/JS PWA (`manifest.json`, akıllı yeniden bağlanma), Apple Shortcuts entegrasyonu
+- **Uzaktan Erişim & Güvenlik:** Rastgele `/k/<anahtar>` erişim doğrulaması, isteğe bağlı `cloudflared` HTTPS tüneli, GitHub Releases üzerinden otomatik güncelleyici
+
+</details>
+
+---
+
 <p align="center">Developed by <b>Yusuf Koçak</b></p>
