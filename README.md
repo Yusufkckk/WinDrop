@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/Yusufkckk/WinDrop/releases/latest/download/WinDrop.exe">
-    <img src="https://img.shields.io/badge/İndir-WinDrop.exe%20(v2.3.1)-2563eb?style=for-the-badge&logo=windows" alt="WinDrop İndir">
+    <img src="https://img.shields.io/badge/İndir-WinDrop.exe%20(v2.4.0)-2563eb?style=for-the-badge&logo=windows" alt="WinDrop İndir">
   </a>
   &nbsp;
   <a href="KURULUM.md">
@@ -84,6 +84,7 @@ Telefondan gönderilen metin ve linkler anında Windows panosuna kopyalanır; PC
 | **Çift Yönlü Metin & Pano** | Telefondan PC'ye metin/link gönder (otomatik panoya kopyalanır) veya PC panosunu tek tıkla telefona yolla. |
 | **Sürükle & Bırak** | Windows'tan dosyayı WinDrop penceresine sürükle → anında telefona indirmeye hazır. |
 | **Uyku/Uyanma & Wi-Fi Dayanıklılığı** | PC uykudan uyandığında veya Wi-Fi değiştiğinde mDNS bağlantısı otomatik tazelenir. |
+| **🌐 Her Yerden Bağlan (HTTPS Tünel)** | İsteğe bağlı tek anahtarla ofis/kütüphane Wi-Fi engellerinde veya 4G/5G üzerinden de %100 bağlantı (ücretsiz Cloudflare tüneli). |
 | **Otomatik Güncelleme** | Yeni sürüm yayınlandığında panelden tek tıkla kendini günceller; dosyaların ve ayarların korunur. |
 
 ---
