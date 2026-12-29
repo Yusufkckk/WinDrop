@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/Yusufkckk/WinDrop/releases/latest/download/WinDrop.exe">
-    <img src="https://img.shields.io/badge/İndir-WinDrop.exe%20(v2.3.0)-2563eb?style=for-the-badge&logo=windows" alt="WinDrop İndir">
+    <img src="https://img.shields.io/badge/İndir-WinDrop.exe%20(v2.3.1)-2563eb?style=for-the-badge&logo=windows" alt="WinDrop İndir">
   </a>
   &nbsp;
   <a href="KURULUM.md">
